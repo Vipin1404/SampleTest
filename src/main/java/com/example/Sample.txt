@@ -1,4 +1,10 @@
+package com.example;
 
-My Name is Vipin K Yedewar my age 32.i'm hardworked
+public class Customer {
 
-Currently working in Kanccrika Pvt. ltd.
+    public void getCustomerDetails() {
+        System.out.println("Customer ID: 101");
+        System.out.println("Customer Name: Vipin");
+        System.out.println("Customer City: Hyderabad");
+    }
+}
