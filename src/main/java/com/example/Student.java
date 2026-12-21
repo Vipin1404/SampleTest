@@ -31,4 +31,13 @@ public class Student {
     public void setDepartment(String department) {
         this.department = department;
     }
+
+    @java.lang.Override
+    public java.lang.String toString() {
+        return "Student{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", department='" + department + '\'' +
+                '}';
+    }
 }
